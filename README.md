@@ -102,13 +102,15 @@ Todo está en **[Releases](../../releases/latest)**. Elige el archivo de tu apar
 | `E-Library_<versión>_kindle-kual.zip` | Kindle con jailbreak, como extensión de KUAL: se descomprime en la raíz del Kindle |
 | `E-Library_<versión>_pocketbook.zip` | PocketBook: se descomprime en la raíz y sale en Aplicaciones |
 | `E-Library_<versión>_codigo-fuente.zip` | El código fuente de esa versión |
+| `E-Library_<versión>_licencias-terceros.txt` | Las licencias de las bibliotecas de otros que lleva E-Library |
 
-<details>
+<details open>
 <summary><b>Antes de instalar</b></summary>
 
 - **Convertir y enviar al lector** (en el ordenador) necesita [Calibre](https://calibre-ebook.com/download), que es gratis. Sin él, E-Library funciona como biblioteca y lector, y te avisa en la pestaña Convertir.
 - **Android**: al abrir el APK, el móvil pide permiso para instalar apps de fuera de la tienda; acéptalo para tu navegador o tu gestor de archivos.
-- **macOS**: la app no está firmada. La primera vez: clic derecho sobre E-Library → **Abrir** → **Abrir**.
+- **Windows**: el instalador no está firmado. Si sale «Windows protegió su PC», pulsa **Más información** → **Ejecutar de todas formas**.
+- **macOS**: la app no está firmada. Si al abrirla dice que no se puede abrir, ve a **Ajustes del Sistema → Privacidad y seguridad** y pulsa **Abrir igualmente** (en macOS 14 o anterior basta con clic derecho sobre E-Library → **Abrir**).
 - **Kobo, Kindle y PocketBook**: es una versión sencilla, hecha para la pantalla de tinta. En el Kindle hace falta que ya tenga jailbreak y KUAL; E-Library no lo hace.
 - No hay versión para iPhone: las condiciones de la App Store no son compatibles con la licencia GPL.
 
@@ -119,5 +121,7 @@ Todo está en **[Releases](../../releases/latest)**. Elige el archivo de tu apar
 E-Library es **software libre**: puedes usarlo, estudiarlo, cambiarlo y compartirlo según la [GNU General Public License, versión 3](https://www.gnu.org/licenses/gpl-3.0.html) (GPL-3.0-only). Cada versión incluye su código fuente completo (`…_codigo-fuente.zip`).
 
 Parte del código se basa en [Calibre](https://calibre-ebook.com) (© Kovid Goyal y colaboradores, GPL v3), traducido a Rust; las notas de cada versión enlazan al código de la versión de Calibre usada. El lector usa [foliate-js](https://github.com/johnfactotum/foliate-js) (MIT).
+
+Las versiones para Kobo, Kindle y PocketBook llevan [MuPDF](https://mupdf.com) (AGPL-3.0) y [FBInk](https://github.com/NiLuJe/FBInk) (GPL-3.0), así que se distribuyen también bajo la [GNU AGPL v3](https://www.gnu.org/licenses/agpl-3.0.html). Todas las demás bibliotecas que usa E-Library, con su licencia y su texto, están en `…_licencias-terceros.txt` de cada versión.
 
 <sub>Capturas de E-Library en Windows. Las portadas son de sus autores y editoriales.</sub>
