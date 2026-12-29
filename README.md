@@ -28,7 +28,7 @@ Windows · macOS · Linux · Android · Kobo · Kindle · PocketBook
 <td width="50%" valign="top">
 
 ### Una biblioteca de verdad
-Tus libros en una **estantería** con sus lomos, en portadas, en lista o con todos los detalles. Busca por título, autor, género o año; filtra por tipo (libro, manga, cómic…) y por estado (leído, pendiente, favorito…); crea colecciones. Los tomos de una misma obra salen juntos y el dibujo sigue de un lomo al siguiente.
+Tus libros en una **estantería** con sus lomos (al añadirlos te pregunta si son libro, manga, cómic…), en portadas, en lista o con todos los detalles. Busca por título, autor, género o año; filtra por tipo (libro, manga, cómic…) y por estado (leído, pendiente, favorito…); crea colecciones. Los tomos de una misma obra salen juntos y el dibujo sigue de un lomo al siguiente.
 
 </td>
 <td width="50%" valign="top">
@@ -70,7 +70,7 @@ Cualquier documento (PDF, Word, EPUB, MOBI, TXT, RTF, cómics, carpetas de imág
 <td width="50%" valign="top">
 
 ### A tu gusto
-Tema claro, oscuro, sepia o el del sistema, con subtemas y color de acento; tamaño de letra y de portadas; **modo tinta electrónica** para lectores con Android. Y en 24 idiomas.
+Tema claro, oscuro, sepia o el del sistema, con subtemas y color de acento; tamaño de letra y de portadas; **modo tinta electrónica** para lectores con Android. Y en 24 idiomas, que se eligen por su bandera.
 
 </td>
 </tr>
@@ -88,7 +88,7 @@ Tema claro, oscuro, sepia o el del sistema, con subtemas y color de acento; tama
 - Noticias por RSS y periódicos del día como libro.
 
 <div align="center">
-<img src="capturas/lista.jpg" alt="Vista de detalles, con tema claro" width="900" />
+<img src="capturas/lista.jpg" alt="Vista de detalles, con todos los datos de cada libro" width="900" />
 </div>
 
 ## Descargar
@@ -96,7 +96,7 @@ Tema claro, oscuro, sepia o el del sistema, con subtemas y color de acento; tama
 Todo está en **[Releases](../../releases/latest)**. Elige el archivo de tu aparato:
 
 | Archivo | Para |
-| --- |
+| --- | --- |
 | `E-Library_<versión>_windows-x64-setup.exe` | Windows 10 y 11 (64 bits) |
 | `E-Library_<versión>_macos-universal.dmg` | macOS, Intel y Apple Silicon |
 | `E-Library_<versión>_linux-x86_64.AppImage` · `_linux-amd64.deb` | Linux (64 bits) |
