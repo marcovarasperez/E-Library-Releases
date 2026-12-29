@@ -45,8 +45,8 @@ Portada, sinopsis, géneros, autores, editorial, año y nota, buscados en intern
 <tr>
 <td width="50%" valign="top">
 
-### Un lector cómodo
-EPUB, MOBI, AZW3, FB2, cómics CBZ y PDF. Subrayados de colores, notas y marcapáginas; tema claro, oscuro o sepia; letra, tamaño, márgenes, una o dos columnas, sentido manga y pantalla completa. Siempre vuelve por donde ibas.
+### Libros gratis y legales
+**Explorar** busca y descarga libros de dominio público y con licencia libre: Project Gutenberg, Internet Archive, Wikisource y tus catálogos OPDS. Cada uno con su ficha antes de descargarlo.
 
 </td>
 <td width="50%" valign="top">
@@ -57,8 +57,8 @@ Conecta tu Kindle, Kobo u otro lector por USB: E-Library lo detecta, le manda lo
 </td>
 </tr>
 <tr>
-<td><img src="capturas/lector.jpg" alt="El lector, con tema sepia y dos columnas" /></td>
-<td><img src="capturas/dispositivo.jpg" alt="Mi dispositivo: un Kobo conectado" /></td>
+<td><img src="capturas/explorar.jpg" alt="Explorar: libros gratis de Project Gutenberg e Internet Archive" /></td>
+<td><img src="capturas/dispositivo.jpg" alt="Mi dispositivo: enviar libros al lector" /></td>
 </tr>
 <tr>
 <td width="50%" valign="top">
@@ -82,7 +82,7 @@ Tema claro, oscuro, sepia o el del sistema, con subtemas y color de acento; tama
 
 ### Y además
 
-- **Explorar** y descargar libros gratis y legales: Project Gutenberg, Internet Archive, Wikisource y catálogos OPDS.
+- **Un lector cómodo** para EPUB, MOBI, AZW3, FB2, cómics CBZ y PDF: subrayados de colores, notas y marcapáginas; tema claro, oscuro o sepia; letra, márgenes, una o dos columnas, sentido manga y pantalla completa. Siempre vuelve por donde ibas.
 - **Sincronización** del progreso, las notas, los estados, las colecciones y los libros entre el PC y el móvil, con **tu propia cuenta** de Google Drive o con tu servidor WebDAV (Nextcloud, un NAS…). E-Library no tiene servidores: tus datos no pasan por nadie más.
 - **Compartir la biblioteca en casa** por wifi, para leerla desde el navegador o desde un lector con OPDS.
 - Noticias por RSS y periódicos del día como libro.
@@ -124,4 +124,4 @@ E-Library es **software libre**: puedes usarlo, estudiarlo, cambiarlo y comparti
 
 Parte del código se basa en [Calibre](https://calibre-ebook.com) (© Kovid Goyal y colaboradores, GPL v3), traducido a Rust; las notas de cada versión enlazan al código de la versión de Calibre usada. El lector usa [foliate-js](https://github.com/johnfactotum/foliate-js) (MIT).
 
-<sub>Las capturas usan clásicos de dominio público; las portadas son las que E-Library genera cuando un libro no trae la suya.</sub>
+<sub>Capturas de E-Library en Windows. Las portadas son de sus autores y editoriales.</sub>
