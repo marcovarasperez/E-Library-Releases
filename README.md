@@ -39,7 +39,7 @@ Portada, sinopsis, géneros, autores, editorial, año y nota, buscados en intern
 </td>
 </tr>
 <tr>
-<td><img src="capturas/portadas.jpg" alt="Vista de portadas" /></td>
+<td><img src="capturas/lista.jpg" alt="Vista de detalles, con todos los datos de cada libro" /></td>
 <td><img src="capturas/ficha.jpg" alt="Ficha de un libro" /></td>
 </tr>
 <tr>
@@ -86,10 +86,6 @@ Tema claro, oscuro, sepia o el del sistema, con subtemas y color de acento; tama
 - **Sincronización** del progreso, las notas, los estados, las colecciones y los libros entre el PC y el móvil, con **tu propia cuenta** de Google Drive o con tu servidor WebDAV (Nextcloud, un NAS…). E-Library no tiene servidores: tus datos no pasan por nadie más.
 - **Compartir la biblioteca en casa** por wifi, para leerla desde el navegador o desde un lector con OPDS.
 - Noticias por RSS y periódicos del día como libro.
-
-<div align="center">
-<img src="capturas/lista.jpg" alt="Vista de detalles, con todos los datos de cada libro" width="900" />
-</div>
 
 ## Descargar
 
