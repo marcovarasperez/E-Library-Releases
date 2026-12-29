@@ -1,41 +1,127 @@
+<div align="center">
+
+<img src="capturas/logo.png" width="96" alt="" />
+
 # E-Library
 
-Programa para **ordenar, leer y convertir libros electrónicos**, en Windows, macOS, Linux y Android (también en lectores de tinta electrónica con Android, como Boox o Meebook).
+**Tu biblioteca de libros electrónicos: ordenar, leer, convertir y llevar al lector.**
+Windows · macOS · Linux · Android · Kobo · Kindle · PocketBook
 
-Las descargas están en **[Releases](../../releases)**.
+[![Descargar](https://img.shields.io/badge/Descargar-última_versión-5b6cff?style=for-the-badge)](../../releases/latest)
+&nbsp;
+![Licencia GPL-3.0](https://img.shields.io/badge/licencia-GPL--3.0-2ea44f?style=for-the-badge)
+&nbsp;
+![24 idiomas](https://img.shields.io/badge/idiomas-24-f59e0b?style=for-the-badge)
 
-## Qué hace
+<br />
 
-- **Biblioteca** como una estantería, con cuatro vistas (Estantería, Portadas, Lista y Detalles), búsqueda, filtros por tipo y estado de lectura, colecciones y orden.
-- **Ficha de cada libro** con datos de internet: portada, sinopsis, géneros, autores, editorial, nota y dónde leerlo legalmente.
-- **Lector integrado** para EPUB, MOBI, AZW3, FB2, CBZ y PDF: subrayados de colores, notas y marcadores, temas, letra, tamaño, márgenes, una o dos columnas, sentido manga, pantalla completa y recuerda por dónde ibas.
-- **Convertir** cualquier documento (PDF, Word, EPUB, MOBI, TXT, RTF, cómics…) al formato de tu lector: Kindle, Kobo, PocketBook, Tolino, Apple Books… y enviarlo por USB.
-- **Unir** varios documentos en un solo EPUB.
+<img src="capturas/estanteria.jpg" alt="La biblioteca como una estantería, con los lomos de los libros" width="900" />
+
+</div>
+
+<br />
+
+## Todo en un sitio
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Una biblioteca de verdad
+Tus libros en una **estantería** con sus lomos, en portadas, en lista o con todos los detalles. Busca por título, autor, género o año; filtra por tipo (libro, manga, cómic…) y por estado (leído, pendiente, favorito…); crea colecciones. Los tomos de una misma obra salen juntos y el dibujo sigue de un lomo al siguiente.
+
+</td>
+<td width="50%" valign="top">
+
+### La ficha de cada libro
+Portada, sinopsis, géneros, autores, editorial, año y nota, buscados en internet al añadir el libro. Y **dónde leerlo legalmente**: préstamo en bibliotecas públicas o tiendas.
+
+</td>
+</tr>
+<tr>
+<td><img src="capturas/portadas.jpg" alt="Vista de portadas" /></td>
+<td><img src="capturas/ficha.jpg" alt="Ficha de un libro" /></td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Un lector cómodo
+EPUB, MOBI, AZW3, FB2, cómics CBZ y PDF. Subrayados de colores, notas y marcapáginas; tema claro, oscuro o sepia; letra, tamaño, márgenes, una o dos columnas, sentido manga y pantalla completa. Siempre vuelve por donde ibas.
+
+</td>
+<td width="50%" valign="top">
+
+### Directo a tu lector
+Conecta tu Kindle, Kobo u otro lector por USB: E-Library lo detecta, le manda los libros en su formato y te enseña los que ya tiene. Las colecciones se convierten en estanterías en el Kobo.
+
+</td>
+</tr>
+<tr>
+<td><img src="capturas/lector.jpg" alt="El lector, con tema sepia y dos columnas" /></td>
+<td><img src="capturas/dispositivo.jpg" alt="Mi dispositivo: un Kobo conectado" /></td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Convertir y unir
+Cualquier documento (PDF, Word, EPUB, MOBI, TXT, RTF, cómics, carpetas de imágenes…) al formato de tu lector. O **une varios en un solo libro**, por capítulos y en orden, y pártelo en tomos si pesa demasiado.
+
+</td>
+<td width="50%" valign="top">
+
+### A tu gusto
+Tema claro, oscuro, sepia o el del sistema, con subtemas y color de acento; tamaño de letra y de portadas; **modo tinta electrónica** para lectores con Android. Y en 24 idiomas.
+
+</td>
+</tr>
+<tr>
+<td><img src="capturas/convertir.jpg" alt="Convertir documentos" /></td>
+<td><img src="capturas/ajustes.jpg" alt="Ajustes de apariencia" /></td>
+</tr>
+</table>
+
+### Y además
+
 - **Explorar** y descargar libros gratis y legales: Project Gutenberg, Internet Archive, Wikisource y catálogos OPDS.
-- **Sincronización con Google Drive**: progreso, notas, estados, colecciones y libros entre el PC y el móvil.
-- **Compartir la biblioteca en casa** por wifi, desde el navegador o un lector con OPDS.
-- **Modo tinta electrónica**: blanco y negro, sin animaciones, botones grandes, siempre por páginas y refresco de pantalla cada pocas páginas. Pensado para lectores con poca memoria y poca potencia.
-- En 24 idiomas.
+- **Sincronización** del progreso, las notas, los estados, las colecciones y los libros entre el PC y el móvil, con **tu propia cuenta** de Google Drive o con tu servidor WebDAV (Nextcloud, un NAS…). E-Library no tiene servidores: tus datos no pasan por nadie más.
+- **Compartir la biblioteca en casa** por wifi, para leerla desde el navegador o desde un lector con OPDS.
+- Noticias por RSS y periódicos del día como libro.
 
-## Qué descargar
+<div align="center">
+<img src="capturas/lista.jpg" alt="Vista de detalles, con tema claro" width="900" />
+</div>
+
+## Descargar
+
+Todo está en **[Releases](../../releases/latest)**. Elige el archivo de tu aparato:
 
 | Archivo | Para |
-| --- | --- |
+| --- |
 | `E-Library_<versión>_windows-x64-setup.exe` | Windows 10 y 11 (64 bits) |
 | `E-Library_<versión>_macos-universal.dmg` | macOS, Intel y Apple Silicon |
-| `E-Library_<versión>_linux-x86_64.AppImage` / `_linux-amd64.deb` | Linux (64 bits) |
+| `E-Library_<versión>_linux-x86_64.AppImage` · `_linux-amd64.deb` | Linux (64 bits) |
 | `E-Library_<versión>_android.apk` | Android: móvil y tablet |
-| `E-Library_<versión>_e-reader.apk` | Lectores de tinta electrónica con Android (Boox, Meebook…) |
-| `E-Library_<versión>_codigo-fuente.zip` | Código fuente de esa versión |
+| `E-Library_<versión>_e-reader.apk` | Lectores de tinta electrónica con Android (Boox, Meebook…): arranca en modo tinta electrónica |
+| `E-Library_<versión>_kobo.zip` | Kobo, con NickelMenu: se descomprime en la raíz del Kobo |
+| `E-Library_<versión>_kindle-kual.zip` | Kindle con jailbreak, como extensión de KUAL: se descomprime en la raíz del Kindle |
+| `E-Library_<versión>_pocketbook.zip` | PocketBook: se descomprime en la raíz y sale en Aplicaciones |
+| `E-Library_<versión>_codigo-fuente.zip` | El código fuente de esa versión |
 
-- **Android**: al abrir el APK, el móvil pide permiso para instalar apps de fuera de la tienda; acéptalo para tu navegador o gestor de archivos.
-- **macOS**: la app no está firmada. La primera vez, clic derecho sobre E-Library → **Abrir** → **Abrir**.
-- **Convertir y enviar al lector** necesita [Calibre](https://calibre-ebook.com/download) instalado (en el PC).
+<details>
+<summary><b>Antes de instalar</b></summary>
+
+- **Convertir y enviar al lector** (en el ordenador) necesita [Calibre](https://calibre-ebook.com/download), que es gratis. Sin él, E-Library funciona como biblioteca y lector, y te avisa en la pestaña Convertir.
+- **Android**: al abrir el APK, el móvil pide permiso para instalar apps de fuera de la tienda; acéptalo para tu navegador o tu gestor de archivos.
+- **macOS**: la app no está firmada. La primera vez: clic derecho sobre E-Library → **Abrir** → **Abrir**.
+- **Kobo, Kindle y PocketBook**: es una versión sencilla, hecha para la pantalla de tinta. En el Kindle hace falta que ya tenga jailbreak y KUAL; E-Library no lo hace.
 - No hay versión para iPhone: las condiciones de la App Store no son compatibles con la licencia GPL.
+
+</details>
 
 ## Licencia
 
-E-Library es software libre: se puede usar, estudiar, cambiar y redistribuir según la [GNU General Public License, versión 3](https://www.gnu.org/licenses/gpl-3.0.html) (GPL-3.0-only).
-Cada versión incluye su código fuente completo (`…_codigo-fuente.zip`).
-Parte del código se basa en [Calibre](https://calibre-ebook.com) (© Kovid Goyal y colaboradores, GPL v3), traducido a Rust; las notas de cada versión enlazan al código de la versión de Calibre usada.
-El lector usa [foliate-js](https://github.com/johnfactotum/foliate-js) (MIT).
+E-Library es **software libre**: puedes usarlo, estudiarlo, cambiarlo y compartirlo según la [GNU General Public License, versión 3](https://www.gnu.org/licenses/gpl-3.0.html) (GPL-3.0-only). Cada versión incluye su código fuente completo (`…_codigo-fuente.zip`).
+
+Parte del código se basa en [Calibre](https://calibre-ebook.com) (© Kovid Goyal y colaboradores, GPL v3), traducido a Rust; las notas de cada versión enlazan al código de la versión de Calibre usada. El lector usa [foliate-js](https://github.com/johnfactotum/foliate-js) (MIT).
+
+<sub>Las capturas usan clásicos de dominio público; las portadas son las que E-Library genera cuando un libro no trae la suya.</sub>
