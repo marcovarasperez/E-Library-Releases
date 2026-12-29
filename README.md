@@ -124,4 +124,8 @@ Parte del código se basa en [Calibre](https://calibre-ebook.com) (© Kovid Goya
 
 Las versiones para Kobo, Kindle y PocketBook llevan [MuPDF](https://mupdf.com) (AGPL-3.0) y [FBInk](https://github.com/NiLuJe/FBInk) (GPL-3.0), así que se distribuyen también bajo la [GNU AGPL v3](https://www.gnu.org/licenses/agpl-3.0.html). Todas las demás bibliotecas que usa E-Library, con su licencia y su texto, están en `…_licencias-terceros.txt` de cada versión.
 
+## Privacidad
+
+E-Library no tiene servidores ni recoge datos: todo se queda en tu aparato, salvo lo que sincronices con **tu** Google Drive o tu servidor WebDAV. Lo cuenta entero la [política de privacidad](PRIVACIDAD.md).
+
 <sub>Capturas de E-Library en Windows. Las portadas son de sus autores y editoriales.</sub>
