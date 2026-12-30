@@ -34,7 +34,7 @@ Tus libros en una **estantería** con sus lomos (al añadirlos te pregunta si so
 <td width="50%" valign="top">
 
 ### La ficha de cada libro
-Portada, sinopsis, géneros, autores, editorial, año y nota, buscados en internet al añadir el libro. Y **dónde leerlo legalmente**: préstamo en bibliotecas públicas o tiendas.
+Portada, sinopsis, géneros, autores, editorial, año y nota, buscados en internet **en tu idioma** al añadir el libro. En manga y cómics, una **guía** con los personajes (con foto), los autores, obras relacionadas y recomendaciones, y aviso de **capítulos nuevos** de lo que sigues. Y **dónde leerlo legalmente**: préstamo en bibliotecas públicas o tiendas.
 
 </td>
 </tr>
@@ -82,9 +82,12 @@ Tema claro, oscuro, sepia o el del sistema, con subtemas y color de acento; tama
 
 ### Y además
 
-- **Un lector cómodo** para EPUB, MOBI, AZW3, FB2, cómics CBZ y PDF: subrayados de colores, notas y marcapáginas; tema claro, oscuro o sepia; letra, márgenes, una o dos columnas, sentido manga y pantalla completa. Siempre vuelve por donde ibas.
-- **Sincronización** del progreso, las notas, los estados, las colecciones y los libros entre el PC y el móvil, con **tu propia cuenta** de Google Drive o con tu servidor WebDAV (Nextcloud, un NAS…). E-Library no tiene servidores: tus datos no pasan por nadie más.
+- **Tu diario de lectura**, en la pestaña Mi lectura: libros, páginas y tiempo del año, racha, objetivos y calendario; estadísticas por mes, tipo, género y autor; tus citas subrayadas; reto del mes, bingo lector y logros; tier list y **Mi año en libros** para compartir como imagen. En cada ficha apuntas tu nota, las fechas, las relecturas, tu reseña y los personajes.
+- **Libros en papel**: añádelos por ISBN o escaneando el código de barras con el móvil, y cuentan en tus estadísticas. **Importa tu historial** de Goodreads o StoryGraph (CSV), y expórtalo cuando quieras.
+- **Un lector cómodo** para EPUB, MOBI, AZW3, FB2, cómics CBZ y PDF: subrayados de colores, notas y marcapáginas; **diccionario** del idioma del libro; tema claro, oscuro o sepia; letra (también la tuya), márgenes, una o dos páginas, sentido manga, zoom con dos dedos en cómics y pantalla completa. Siempre vuelve por donde ibas.
+- **Sincronización** del progreso, las notas, los estados, el diario, las colecciones y los libros entre el PC y el móvil, con **tu propia cuenta** de Google Drive o con tu servidor WebDAV (Nextcloud, un NAS…). E-Library no tiene servidores: tus datos no pasan por nadie más.
 - **Compartir la biblioteca en casa** por wifi, para leerla desde el navegador o desde un lector con OPDS.
+- **Bloqueo con PIN** (y huella en el móvil) y **widget de Android** con el libro que estás leyendo.
 - Noticias por RSS y periódicos del día como libro.
 
 ## Descargar
