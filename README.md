@@ -9,7 +9,7 @@ Windows · macOS · Linux · Android · Kobo · Kindle · PocketBook
 
 [![Descargar](https://img.shields.io/badge/Descargar-última_versión-5b6cff?style=for-the-badge)](../../releases/latest)
 &nbsp;
-![Licencia GPL-3.0](https://img.shields.io/badge/licencia-GPL--3.0-2ea44f?style=for-the-badge)
+![Gratis, sin uso comercial](https://img.shields.io/badge/licencia-PolyForm_Noncommercial-2ea44f?style=for-the-badge)
 &nbsp;
 ![24 idiomas](https://img.shields.io/badge/idiomas-24-f59e0b?style=for-the-badge)
 
@@ -88,7 +88,32 @@ Tema claro, oscuro, sepia o el del sistema, con subtemas y color de acento; tama
 - **Sincronización** del progreso, las notas, los estados, el diario, las colecciones y los libros entre el PC y el móvil, con **tu propia cuenta** de Google Drive o con tu servidor WebDAV (Nextcloud, un NAS…). E-Library no tiene servidores: tus datos no pasan por nadie más.
 - **Compartir la biblioteca en casa** por wifi, para leerla desde el navegador o desde un lector con OPDS.
 - **Bloqueo con PIN** (y huella en el móvil) y **widget de Android** con el libro que estás leyendo.
+- **Diccionario sin internet** en 24 idiomas, traducir, buscar en el libro, notas al pie, leer en voz alta, brillo y luz cálida, recorte de márgenes y modo webtoon en cómics.
 - Noticias por RSS y periódicos del día como libro.
+
+## En tu Kindle, Kobo o PocketBook
+
+Un programa propio, pequeño y rápido, hecho para la pantalla de tinta (no necesita Android). Lee la misma carpeta de libros que la app del ordenador.
+
+<table>
+<tr>
+<td width="33%"><img src="capturas/eink-biblioteca.png" alt="Biblioteca en el lector de tinta" /></td>
+<td width="33%"><img src="capturas/eink-pagina.png" alt="Una página del libro" /></td>
+<td width="33%"><img src="capturas/eink-menu.png" alt="Menú del lector: letra, página, estilo, pantalla…" /></td>
+</tr>
+<tr>
+<td><img src="capturas/eink-ficha.png" alt="Ficha del libro" /></td>
+<td><img src="capturas/eink-palabra.png" alt="Diccionario al mantener pulsada una palabra" /></td>
+<td><img src="capturas/eink-ajustes.png" alt="Ajustes desde la biblioteca" /></td>
+</tr>
+</table>
+
+- **EPUB, FB2, MOBI, AZW3, TXT, PDF y cómics CBZ**, con fuente (también las tuyas), tamaño, grosor, interlineado, márgenes, justificar y guiones.
+- **Ficha** como en el ordenador: datos de internet (con Wi-Fi), sinopsis, tu nota y estado, Mi lectura, personajes, dónde leerlo, editar datos y cambiar la portada.
+- **Mantén pulsada una palabra**: diccionario sin internet (se descarga el del idioma del libro), Wiktionary, Wikipedia, traducir, subrayar o nota; también quitar el subrayado de solo unas palabras.
+- **Ajustes** desde la biblioteca o leyendo: modo noche, contraste, limpieza de pantalla, giro, reposo con la portada, barra de estado, zonas de toque, gestos y pasar página solo.
+- **Luz y calidez** deslizando por el borde, **Mi lectura** con racha y calendario, sincronización con tu Google Drive y un **tutorial** la primera vez.
+- Los libros con DRM de las tiendas (Amazon, Kobo…) no se pueden abrir.
 
 ## Descargar
 
@@ -114,21 +139,25 @@ Todo está en **[Releases](../../releases/latest)**. Elige el archivo de tu apar
 - **Android**: al abrir el APK, el móvil pide permiso para instalar apps de fuera de la tienda; acéptalo para tu navegador o tu gestor de archivos.
 - **Windows**: el instalador no está firmado. Si sale «Windows protegió su PC», pulsa **Más información** → **Ejecutar de todas formas**.
 - **macOS**: la app no está firmada. Si al abrirla dice que no se puede abrir, ve a **Ajustes del Sistema → Privacidad y seguridad** y pulsa **Abrir igualmente** (en macOS 14 o anterior basta con clic derecho sobre E-Library → **Abrir**).
-- **Kobo, Kindle y PocketBook**: es una versión sencilla, hecha para la pantalla de tinta. En el Kindle hace falta que ya tenga jailbreak y KUAL; E-Library no lo hace.
-- No hay versión para iPhone: las condiciones de la App Store no son compatibles con la licencia GPL.
+- **Kobo, Kindle y PocketBook**: descomprime el ZIP en la raíz del lector por USB. En el Kindle hace falta que ya tenga jailbreak y KUAL (E-Library no lo hace); en el Kobo, NickelMenu.
+- No hay versión para iPhone.
 
 </details>
 
 ## Licencia
 
-E-Library es **software libre**: puedes usarlo, estudiarlo, cambiarlo y compartirlo según la [GNU General Public License, versión 3](https://www.gnu.org/licenses/gpl-3.0.html) (GPL-3.0-only). Cada versión incluye su código fuente completo (`…_codigo-fuente.zip`).
+Desde la versión 2.1.2, E-Library tiene la licencia [PolyForm Noncommercial 1.0.0](LICENSE):
 
-Parte del código se basa en [Calibre](https://calibre-ebook.com) (© Kovid Goyal y colaboradores, GPL v3), traducido a Rust; las notas de cada versión enlazan al código de la versión de Calibre usada. El lector usa [foliate-js](https://github.com/johnfactotum/foliate-js) (MIT).
+- ✅ Cualquiera puede **usarla gratis**, copiarla, compartirla y cambiarla: en casa, en clase, en una biblioteca, una ONG o un organismo público.
+- ❌ **No se puede vender** ni usar con fines comerciales (cobrar por ella, meterla en un producto de pago o usarla para ganar dinero).
+- Quien la comparta tiene que incluir la licencia y el aviso de copyright.
 
-Las versiones para Kobo, Kindle y PocketBook llevan [MuPDF](https://mupdf.com) (AGPL-3.0) y [FBInk](https://github.com/NiLuJe/FBInk) (GPL-3.0), así que se distribuyen también bajo la [GNU AGPL v3](https://www.gnu.org/licenses/agpl-3.0.html). Todas las demás bibliotecas que usa E-Library, con su licencia y su texto, están en `…_licencias-terceros.txt` de cada versión.
+Cada versión incluye su código fuente completo (`…_codigo-fuente.zip`). Las versiones hasta la 2.1.1 se publicaron con la GNU GPL v3 y esas copias siguen con esa licencia.
+
+[Calibre](https://calibre-ebook.com) (GPL v3) se instala aparte: E-Library solo llama a sus programas para convertir. El lector usa [foliate-js](https://github.com/johnfactotum/foliate-js) (MIT) y la versión de tinta lee los PDF con [hayro](https://github.com/LaurenzV/hayro). Todas las bibliotecas que lleva E-Library, con su licencia y su texto, están en `…_licencias-terceros.txt` de cada versión.
 
 ## Privacidad
 
 E-Library no tiene servidores ni recoge datos: todo se queda en tu aparato, salvo lo que sincronices con **tu** Google Drive o tu servidor WebDAV. Lo cuenta entero la [política de privacidad](PRIVACIDAD.md).
 
-<sub>Capturas de E-Library en Windows. Las portadas son de sus autores y editoriales.</sub>
+<sub>Capturas de E-Library en Windows y en el simulador del lector de tinta (con libros de dominio público). Las portadas de las capturas de Windows son de sus autores y editoriales.</sub>

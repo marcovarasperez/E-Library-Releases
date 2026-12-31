@@ -2,7 +2,7 @@
 
 Última actualización: 29 de diciembre de 2026
 
-E-Library es una aplicación libre (GPL-3.0) para ordenar, leer y convertir libros electrónicos en Windows, macOS, Linux, Android y lectores de tinta electrónica. Esta página explica qué datos usa y adónde van.
+E-Library es una aplicación gratuita (licencia PolyForm Noncommercial 1.0.0) para ordenar, leer y convertir libros electrónicos en Windows, macOS, Linux, Android y lectores de tinta electrónica. Esta página explica qué datos usa y adónde van.
 
 ## En resumen
 
